@@ -25,9 +25,9 @@ scanf("%d",&(p->data));
 p->next=NULL;
 }
 
-while(p!= NULL){
-printf("%d ",(p->data));
-p=p->next;
+while(head!= NULL){
+printf("%d ",(head->data));
+head=head->next;
 }
 
     return 0;
